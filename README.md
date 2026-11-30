@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#28](https://github.com/allonsy-studio/actions-file-diff/pull/28) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-2. 💪 Opened PR [#28](https://github.com/allonsy-studio/actions-file-diff/pull/28) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-3. ℹ️ Assigned PR [#60](https://github.com/allonsy-studio/.github/pull/60) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-4. 💪 Opened PR [#60](https://github.com/allonsy-studio/.github/pull/60) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-5. 🎉 Merged PR [#75](https://github.com/allonsy-studio/course-kit/pull/75) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+1. ℹ️ Assigned PR [#61](https://github.com/allonsy-studio/.github/pull/61) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+2. 💪 Opened PR [#61](https://github.com/allonsy-studio/.github/pull/61) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+3. ℹ️ Assigned PR [#30](https://github.com/allonsy-studio/actions-file-diff/pull/30) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
+4. 💪 Opened PR [#30](https://github.com/allonsy-studio/actions-file-diff/pull/30) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
+5. 🔒 Closed issue [#23](https://github.com/allonsy-studio/actions-file-diff/issues/23) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
