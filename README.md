@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#83](https://github.com/allonsy-studio/course-kit/pull/83) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-2. 🎉 Merged PR [#86](https://github.com/allonsy-studio/course-kit/pull/86) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-3. ℹ️ Assigned PR [#86](https://github.com/allonsy-studio/course-kit/pull/86) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-4. 💪 Opened PR [#86](https://github.com/allonsy-studio/course-kit/pull/86) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-5. 🎉 Merged PR [#82](https://github.com/allonsy-studio/course-kit/pull/82) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+1. ℹ️ Assigned PR [#35](https://github.com/allonsy-studio/actions-weaver/pull/35) in [allonsy-studio/actions-weaver](https://github.com/allonsy-studio/actions-weaver)
+2. 💪 Opened PR [#35](https://github.com/allonsy-studio/actions-weaver/pull/35) in [allonsy-studio/actions-weaver](https://github.com/allonsy-studio/actions-weaver)
+3. ℹ️ Assigned PR [#303](https://github.com/allonsy-studio/stylelint-header/pull/303) in [allonsy-studio/stylelint-header](https://github.com/allonsy-studio/stylelint-header)
+4. 💪 Opened PR [#303](https://github.com/allonsy-studio/stylelint-header/pull/303) in [allonsy-studio/stylelint-header](https://github.com/allonsy-studio/stylelint-header)
+5. ℹ️ Assigned PR [#88](https://github.com/allonsy-studio/course-kit/pull/88) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
