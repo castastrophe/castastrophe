@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#35](https://github.com/allonsy-studio/actions-weaver/pull/35) in [allonsy-studio/actions-weaver](https://github.com/allonsy-studio/actions-weaver)
-2. 💪 Opened PR [#35](https://github.com/allonsy-studio/actions-weaver/pull/35) in [allonsy-studio/actions-weaver](https://github.com/allonsy-studio/actions-weaver)
-3. ℹ️ Assigned PR [#303](https://github.com/allonsy-studio/stylelint-header/pull/303) in [allonsy-studio/stylelint-header](https://github.com/allonsy-studio/stylelint-header)
-4. 💪 Opened PR [#303](https://github.com/allonsy-studio/stylelint-header/pull/303) in [allonsy-studio/stylelint-header](https://github.com/allonsy-studio/stylelint-header)
-5. ℹ️ Assigned PR [#88](https://github.com/allonsy-studio/course-kit/pull/88) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+1. ℹ️ Assigned PR [#50](https://github.com/allonsy-studio/envoy/pull/50) in [allonsy-studio/envoy](https://github.com/allonsy-studio/envoy)
+2. 💪 Opened PR [#50](https://github.com/allonsy-studio/envoy/pull/50) in [allonsy-studio/envoy](https://github.com/allonsy-studio/envoy)
+3. 🎉 Merged PR [#88](https://github.com/allonsy-studio/course-kit/pull/88) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+4. ℹ️ Assigned PR [#62](https://github.com/allonsy-studio/.github/pull/62) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+5. 💪 Opened PR [#62](https://github.com/allonsy-studio/.github/pull/62) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
