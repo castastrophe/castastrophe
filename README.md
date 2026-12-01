@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#33](https://github.com/allonsy-studio/actions-file-diff/pull/33) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-2. 🎉 Merged PR [#34](https://github.com/allonsy-studio/actions-file-diff/pull/34) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-3. ℹ️ Assigned PR [#34](https://github.com/allonsy-studio/actions-file-diff/pull/34) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-4. 💪 Opened PR [#34](https://github.com/allonsy-studio/actions-file-diff/pull/34) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-5. 🎉 Merged PR [#17](https://github.com/allonsy-studio/link-checker/pull/17) in [allonsy-studio/link-checker](https://github.com/allonsy-studio/link-checker)
+1. ℹ️ Assigned PR [#18](https://github.com/allonsy-studio/link-checker/pull/18) in [allonsy-studio/link-checker](https://github.com/allonsy-studio/link-checker)
+2. 💪 Opened PR [#18](https://github.com/allonsy-studio/link-checker/pull/18) in [allonsy-studio/link-checker](https://github.com/allonsy-studio/link-checker)
+3. ℹ️ Assigned PR [#90](https://github.com/allonsy-studio/course-kit/pull/90) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+4. 💪 Opened PR [#90](https://github.com/allonsy-studio/course-kit/pull/90) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+5. ℹ️ Assigned PR [#39](https://github.com/allonsy-studio/webc-resources/pull/39) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
