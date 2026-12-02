@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#63](https://github.com/allonsy-studio/.github/pull/63) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-2. 💪 Opened PR [#63](https://github.com/allonsy-studio/.github/pull/63) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-3. 🎉 Merged PR [#5](https://github.com/castastrophe/.github/pull/5) in [castastrophe/.github](https://github.com/castastrophe/.github)
-4. 🎉 Merged PR [#4](https://github.com/castastrophe/.github/pull/4) in [castastrophe/.github](https://github.com/castastrophe/.github)
-5. ℹ️ Assigned PR [#251](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/251) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
+1. 🎉 Merged PR [#63](https://github.com/allonsy-studio/.github/pull/63) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+2. ℹ️ Assigned PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
+3. 💪 Opened PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
+4. 🎉 Merged PR [#90](https://github.com/allonsy-studio/course-kit/pull/90) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+5. 🎉 Merged PR [#251](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/251) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
