@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#18](https://github.com/allonsy-studio/link-checker/pull/18) in [allonsy-studio/link-checker](https://github.com/allonsy-studio/link-checker)
-2. 🎉 Merged PR [#63](https://github.com/allonsy-studio/.github/pull/63) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-3. ℹ️ Assigned PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-4. 💪 Opened PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
-5. 🎉 Merged PR [#90](https://github.com/allonsy-studio/course-kit/pull/90) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+1. 🎉 Merged PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
+2. 🎉 Merged PR [#39](https://github.com/allonsy-studio/webc-resources/pull/39) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+3. 🎉 Merged PR [#18](https://github.com/allonsy-studio/link-checker/pull/18) in [allonsy-studio/link-checker](https://github.com/allonsy-studio/link-checker)
+4. 🎉 Merged PR [#63](https://github.com/allonsy-studio/.github/pull/63) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+5. ℹ️ Assigned PR [#37](https://github.com/allonsy-studio/actions-file-diff/pull/37) in [allonsy-studio/actions-file-diff](https://github.com/allonsy-studio/actions-file-diff)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
