@@ -1,17 +1,70 @@
 name: Update README with recent activity
 
+# Rebuilds the "Recent activity" section of README.md from public GitHub
+# events and saves it through the contents API, so GitHub signs the commit.
+# Commits only when the section changed; runs on the branch it was started
+# from (main for the schedule).
+
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: "17 9 * * *"
   workflow_dispatch:
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
+  update:
     name: Update the README with recent activity
-
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const branch = context.ref.replace("refs/heads/", "");
+            const cap = (s) => s[0].toUpperCase() + s.slice(1);
+            const repoLink = (name) => `[${name}](https://github.com/${name})`;
+
+            /** One markdown line per supported event, or null to skip it. */
+            const serialize = ({ type, payload: p, repo: { name } }) => {
+              const where = `in ${repoLink(name)}`;
+              if (type === "IssueCommentEvent")
+                return `🗣 Commented on [#${p.issue.number}](${p.comment.html_url}) ${where}`;
+              if (type === "IssuesEvent") {
+                const emoji = { opened: "❗", reopened: "🔓", closed: "🔒" }[p.action] ?? "ℹ️";
+                return `${emoji} ${cap(p.action)} issue [#${p.issue.number}](${p.issue.html_url}) ${where}`;
+              }
+              if (type === "PullRequestEvent") {
+                const action = p.action === "closed" && p.pull_request.merged ? "merged" : p.action;
+                const emoji = { opened: "💪", closed: "❌", merged: "🎉" }[action] ?? "ℹ️";
+                const n = p.pull_request.number;
+                return `${emoji} ${cap(action)} PR [#${n}](https://github.com/${name}/pull/${n}) ${where}`;
+              }
+              if (type === "ReleaseEvent") {
+                const r = p.release;
+                return `🚀 ${cap(p.action)} release [${r.name || r.tag_name}](${r.html_url}) ${where}`;
+              }
+              return null;
+            };
+
+            const { data: events } = await github.rest.activity.listPublicEventsForUser({ username: owner, per_page: 100 });
+            const lines = events.map(serialize).filter(Boolean).slice(0, 5);
+            if (!lines.length) return core.info("No recent activity; README left as is.");
+
+            const { data: file } = await github.rest.repos.getContent({ owner, repo, path: "README.md", ref: branch });
+            const readme = Buffer.from(file.content, "base64").toString("utf8");
+            const section = /(<!--START_SECTION:activity-->\n)[\s\S]*?(\n?<!--END_SECTION:activity-->)/;
+            if (!section.test(readme)) return core.setFailed("Activity markers not found in README.md.");
+
+            const list = lines.map((line, i) => `${i + 1}. ${line}`).join("\n");
+            const updated = readme.replace(section, (_, start, end) => `${start}${list}\n${end.trimStart()}`);
+            if (updated === readme) return core.info("No changes to the activity section.");
+
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, branch,
+              path: "README.md",
+              sha: file.sha,
+              message: "docs: update recent activity",
+              content: Buffer.from(updated).toString("base64"),
+            });
+            core.info(`Updated README.md on ${branch}.`);
