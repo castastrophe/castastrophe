@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#252](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/252) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
-2. ℹ️ Assigned PR [#252](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/252) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
-3. 💪 Opened PR [#65](https://github.com/allonsy-studio/.github/pull/65) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-4. ℹ️ Assigned PR [#65](https://github.com/allonsy-studio/.github/pull/65) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
-5. 💪 Opened PR [#252](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/252) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
+1. ℹ️ Assigned PR [#10](https://github.com/castastrophe/castastrophe/pull/10) in [castastrophe/castastrophe](https://github.com/castastrophe/castastrophe)
+2. 💪 Opened PR [#10](https://github.com/castastrophe/castastrophe/pull/10) in [castastrophe/castastrophe](https://github.com/castastrophe/castastrophe)
+3. 🎉 Merged PR [#252](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/252) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
+4. ℹ️ Assigned PR [#252](https://github.com/castastrophe/postcss-custom-prop-sorting/pull/252) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
+5. 💪 Opened PR [#65](https://github.com/allonsy-studio/.github/pull/65) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
