@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/castastrophe/castastrophe/pull/10) in [castastrophe/castastrophe](https://github.com/castastrophe/castastrophe)
-2. ❗ Opened issue [#254](https://github.com/castastrophe/postcss-custom-prop-sorting/issues/254) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
-3. 🎉 Merged PR [#38](https://github.com/allonsy-studio/webc-resources/pull/38) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-4. ℹ️ Labeled issue [#254](https://github.com/castastrophe/postcss-custom-prop-sorting/issues/254) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
-5. ℹ️ Assigned issue [#254](https://github.com/castastrophe/postcss-custom-prop-sorting/issues/254) in [castastrophe/postcss-custom-prop-sorting](https://github.com/castastrophe/postcss-custom-prop-sorting)
+1. 🎉 Merged PR [#47](https://github.com/allonsy-studio/webc-resources/pull/47) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+2. 🎉 Merged PR [#28](https://github.com/allonsy-studio/webc-docs/pull/28) in [allonsy-studio/webc-docs](https://github.com/allonsy-studio/webc-docs)
+3. 🎉 Merged PR [#67](https://github.com/allonsy-studio/.github/pull/67) in [allonsy-studio/.github](https://github.com/allonsy-studio/.github)
+4. ℹ️ Assigned PR [#28](https://github.com/allonsy-studio/webc-docs/pull/28) in [allonsy-studio/webc-docs](https://github.com/allonsy-studio/webc-docs)
+5. ℹ️ Assigned PR [#47](https://github.com/allonsy-studio/webc-resources/pull/47) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
