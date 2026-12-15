@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#41](https://github.com/allonsy-studio/webc-resources/pull/41) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-2. 🎉 Merged PR [#42](https://github.com/allonsy-studio/webc-resources/pull/42) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-3. ❗ Opened issue [#9706](https://github.com/stylelint/stylelint/issues/9706) in [stylelint/stylelint](https://github.com/stylelint/stylelint)
-4. 🎉 Merged PR [#47](https://github.com/allonsy-studio/webc-resources/pull/47) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-5. 🎉 Merged PR [#28](https://github.com/allonsy-studio/webc-docs/pull/28) in [allonsy-studio/webc-docs](https://github.com/allonsy-studio/webc-docs)
+1. 🎉 Merged PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+2. 🎉 Merged PR [#49](https://github.com/allonsy-studio/webc-resources/pull/49) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+3. ℹ️ Assigned PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+4. ℹ️ Assigned PR [#49](https://github.com/allonsy-studio/webc-resources/pull/49) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+5. 💪 Opened PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
