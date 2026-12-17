@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-2. 🎉 Merged PR [#49](https://github.com/allonsy-studio/webc-resources/pull/49) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-3. ℹ️ Assigned PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-4. ℹ️ Assigned PR [#49](https://github.com/allonsy-studio/webc-resources/pull/49) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
-5. 💪 Opened PR [#50](https://github.com/allonsy-studio/webc-resources/pull/50) in [allonsy-studio/webc-resources](https://github.com/allonsy-studio/webc-resources)
+1. 💪 Opened PR [#94](https://github.com/allonsy-studio/course-kit/pull/94) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+2. ℹ️ Assigned PR [#94](https://github.com/allonsy-studio/course-kit/pull/94) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+3. ℹ️ Assigned PR [#93](https://github.com/allonsy-studio/course-kit/pull/93) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+4. 💪 Opened PR [#93](https://github.com/allonsy-studio/course-kit/pull/93) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+5. 🎉 Merged PR [#92](https://github.com/allonsy-studio/course-kit/pull/92) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
