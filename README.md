@@ -15,11 +15,11 @@ Visit [allons-y.studio](http://allons-y.studio/) for more about how we might wor
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#111](https://github.com/allonsy-studio/course-kit/pull/111) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-2. 💪 Opened PR [#111](https://github.com/allonsy-studio/course-kit/pull/111) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-3. ℹ️ Assigned PR [#110](https://github.com/allonsy-studio/course-kit/pull/110) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-4. 💪 Opened PR [#110](https://github.com/allonsy-studio/course-kit/pull/110) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
-5. ℹ️ Assigned PR [#109](https://github.com/allonsy-studio/course-kit/pull/109) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
+1. ❌ Closed PR [#193](https://github.com/allonsy-studio/glob-concat-cli/pull/193) in [allonsy-studio/glob-concat-cli](https://github.com/allonsy-studio/glob-concat-cli)
+2. 🎉 Merged PR [#198](https://github.com/allonsy-studio/glob-concat-cli/pull/198) in [allonsy-studio/glob-concat-cli](https://github.com/allonsy-studio/glob-concat-cli)
+3. 💪 Opened PR [#198](https://github.com/allonsy-studio/glob-concat-cli/pull/198) in [allonsy-studio/glob-concat-cli](https://github.com/allonsy-studio/glob-concat-cli)
+4. 💪 Opened PR [#197](https://github.com/allonsy-studio/glob-concat-cli/pull/197) in [allonsy-studio/glob-concat-cli](https://github.com/allonsy-studio/glob-concat-cli)
+5. ℹ️ Assigned PR [#114](https://github.com/allonsy-studio/course-kit/pull/114) in [allonsy-studio/course-kit](https://github.com/allonsy-studio/course-kit)
 <!--END_SECTION:activity-->
 
 ## Funding ☕️
